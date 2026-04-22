@@ -1,0 +1,31 @@
+import React from 'react'
+import {BrowserRouter, Routes, Route, Link} from 'react-router-dom'
+import Home from './Components/Home'
+import Hollywood from './Components/Hollywood'
+import Food from './Components/Food'
+import Fitness from './Components/Fitness'
+import Bollywood from './Components/Bollywood'
+import Technology from './Components/Technology'
+import './App.css'
+import Navbar from './Components/Navbar'
+const App = () => {
+  return (
+    <div>
+      
+      <BrowserRouter>
+        <Navbar/>
+        <Routes>
+          <Route path="/" element={<Home/>}/>
+          <Route path="/hollywood" element={<Hollywood/>}/>
+          <Route path="/bollywood" element={<Bollywood/>}/>
+          <Route path="/technology" element={<Technology/>}/>
+          <Route path="/fitness" element={<Fitness/>}/>
+          <Route path="/food" element={<Food/>}/>
+        </Routes>
+      </BrowserRouter>
+
+    </div>
+  )
+}
+
+export default App
